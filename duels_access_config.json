@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "killSwitchArmed": false,
+  "killSwitchArmed": true,
   "killSwitchReason": "🛡️ Duels Suite is temporarily offline for emergency maintenance.",
   "whitelisted": [
     "724e72411",
